@@ -2,7 +2,7 @@
 
 **Course:** Fundamentals of Data Analytics · **Presentation:** Dec 3 · **Duration:** ~13 minutes
 
-## Group members (FILL IN the full names and student IDs)
+## Group members
 
 | # | Full name | Student ID |
 |---|-----------|------------|

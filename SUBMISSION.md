@@ -6,10 +6,10 @@
 
 | # | Full name | Student ID |
 |---|-----------|------------|
-| 1 | Jaismine Kaur | 300415820 |
-| 2 | Grace Ulffe | 300381841 |
-| 3 | Sukhdeep Kaur | 300416007 |
-| 4 | Manpreet Saini | 300413558 |
+| 1 | (filled in the submission README) | — |
+| 2 | (filled in the submission README) | — |
+| 3 | (filled in the submission README) | — |
+| 4 | (filled in the submission README) | — |
 
 > ⚠️ All four names + IDs must appear in the submission. One member submits everything.
 
